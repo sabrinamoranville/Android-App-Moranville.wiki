@@ -1,0 +1,1 @@
+I have been working on my app for the past few weeks and I am making progress on the layout and filter input fields. Having issues with the toolbar. Plan to continue fixing the errors and working towards completion. 
